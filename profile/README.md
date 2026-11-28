@@ -56,4 +56,4 @@ Every feature is free and stays free. If Pesa Clarity helps you, you can give th
 - **Add your bank, Sacco or wallet.** A small YAML pack with synthetic sample messages in [ujumbe-parsers](https://github.com/pesaclarity/ujumbe-parsers); no Flutter needed.
 - **Build with us.** Flutter, Python, machine learning, design, copy and Swahili are all welcome. Start with [good first issues](https://github.com/search?q=org%3Apesaclarity+label%3A%22good+first+issue%22+is%3Aopen&type=issues), [help wanted](https://github.com/search?q=org%3Apesaclarity+label%3A%22help+wanted%22+is%3Aopen&type=issues) and the [contributing guide](https://github.com/pesaclarity/.github/blob/main/CONTRIBUTING.md).
 
-Status: pre-alpha. Test builds are on Releases; not yet on the Play Store or F-Droid.
+Status: early release. The Android app is on [Google Play](https://play.google.com/store/apps/details?id=com.pesaclarity.app); test builds, including an unsigned iPhone build, are on Releases. Not yet on F-Droid.
