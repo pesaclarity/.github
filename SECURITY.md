@@ -19,7 +19,7 @@ Out of scope: denial of service, social engineering, and reports from automated 
 
 ## Supported versions
 
-Pre-alpha: only the latest `main` of each repository is supported.
+Only the latest release of the app, on Google Play and on GitHub Releases, and the latest `main` of each repository are supported.
 
 ## Disclosure
 
