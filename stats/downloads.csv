@@ -9280,12 +9280,12 @@ date,release,file,downloads
 2026-12-19,v0.7.0,pesaclarity-foss.apk,0
 2026-12-19,v0.7.0,pesaclarity-play-32bit.apk,0
 2026-12-19,v0.7.0,pesaclarity-play.apk,0
-2026-12-19,test-build,pesaclarity-foss-32bit.apk,7
-2026-12-19,test-build,pesaclarity-foss.apk,7
-2026-12-19,test-build,pesaclarity-ios-commit.txt,1
-2026-12-19,test-build,pesaclarity-ios-unsigned.ipa,6
+2026-12-19,test-build,pesaclarity-foss-32bit.apk,15
+2026-12-19,test-build,pesaclarity-foss.apk,15
+2026-12-19,test-build,pesaclarity-ios-commit.txt,2
+2026-12-19,test-build,pesaclarity-ios-unsigned.ipa,14
 2026-12-19,test-build,pesaclarity-play-32bit.apk,0
-2026-12-19,test-build,pesaclarity-play.apk,7
+2026-12-19,test-build,pesaclarity-play.apk,16
 2026-12-19,test-build,pesaclarity-sidestore.json,0
 2026-12-19,screenshots-main,accounts-dark.png,2
 2026-12-19,screenshots-main,accounts-light.png,2
